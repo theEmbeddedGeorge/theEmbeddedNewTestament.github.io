@@ -13,13 +13,17 @@
 
 ### 🌐 **Interactive Website — [EmbeddedInterviewLab](https://embeddedinterviewlab.com/)**
 
-*69 in-depth topic guides • 275+ community-ranked interview questions • 75 coding problems with AI feedback*
+*69 topic guides across 12 domains • 357 community-ranked interview questions • 230 C/C++ coding problems*
 
-| [**📚 Knowledge Topics**](https://embeddedinterviewlab.com/topics/) | [**🎯 Question Bank**](https://embeddedinterviewlab.com/questions?utm_source=github&utm_medium=referral&utm_campaign=readme_hero) | [**💻 Coding Practice**](https://embeddedinterviewlab.com/coding/) |
+| [**📚 Knowledge Topics**](https://embeddedinterviewlab.com/topics/) | [**🎯 Question Bank**](https://embeddedinterviewlab.com/questions/?utm_source=github&utm_medium=referral&utm_campaign=readme_hero) | [**💻 Coding Practice**](https://embeddedinterviewlab.com/coding/) |
 |:---:|:---:|:---:|
-| C, MCU, peripherals, RTOS, networking, wireless | 275+ ranked questions with model answers | C/C++ problems with AI feedback |
+| C, MCU architecture, peripherals, RTOS, networking, and more | Community-ranked questions with model answers | C/C++ starters, AI feedback, and reference solutions that follow your selected language |
 
-🔥 **Featured:** [**The 82 Most Common Embedded Interview Questions (r/embedded)**](https://embeddedinterviewlab.com/questions/reddit?utm_source=github&utm_medium=referral&utm_campaign=readme_reddit) — the classic r/embedded list, every question answered with a detailed model answer.
+**Coding collections:** [100 Most Asked LeetCode Interview Problems](https://embeddedinterviewlab.com/interview/coding/leetcode-most-asked/) ([practice all 100](https://embeddedinterviewlab.com/coding/?collection=leetcode-most-asked)), [Firmware Coding Essentials](https://embeddedinterviewlab.com/interview/coding/firmware-essentials/), and [OS & RTOS Coding Essentials](https://embeddedinterviewlab.com/interview/coding/os-rtos-essentials/).
+
+**Question Bank highlight:** [82 Most Common Embedded Interview Questions (r/embedded)](https://embeddedinterviewlab.com/questions/reddit/?utm_source=github&utm_medium=referral&utm_campaign=readme_reddit), each with a model answer.
+
+**After signing in:** Track coding progress and see your engineering level and badges on the [Dashboard](https://embeddedinterviewlab.com/dashboard/). Share interview experiences in the [Forum](https://embeddedinterviewlab.com/forum/).
 
 **[👉 Start learning at embeddedinterviewlab.com](https://embeddedinterviewlab.com/)**
 

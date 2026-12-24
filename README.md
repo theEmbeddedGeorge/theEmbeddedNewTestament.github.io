@@ -31,29 +31,73 @@
 
 ---
 
+## Index
+
+- [Interview Preparation Strategy](#-interview-preparation-strategy)
+- [High Priority Topics](#-high-priority-topics-95-of-interviews)
+  - [C Programming Mastery](#c-programming-mastery)
+  - [Hardware Fundamentals](#hardware-fundamentals)
+  - [Communication Interfaces & Protocols](#communication-interfaces--protocols)
+- [Medium Priority Topics](#-medium-priority-topics-70-of-interviews)
+  - [Real-Time Systems & RTOS](#real-time-systems--rtos)
+  - [Debugging & Testing](#debugging--testing)
+  - [System Integration](#system-integration)
+- [Advanced Topics](#-advanced-topics-50-for-senior-roles)
+  - [Advanced Hardware](#advanced-hardware)
+  - [Embedded Security](#embedded-security)
+  - [Performance Optimization](#performance-optimization)
+- [Specialized Domains](#-specialized-domains-domain-specific-knowledge)
+  - [Data Structures & Algorithms](#data-structures--algorithms)
+  - [Operating Systems & Linux](#operating-systems--linux)
+  - [Computer Architecture](#computer-architecture)
+- [Study Schedule by Experience Level](#-study-schedule-by-experience-level)
+- [Most Frequently Asked Interview Questions](#-most-frequently-asked-interview-questions)
+- [Success Tips](#-success-tips-for-embedded-software-interviews)
+- [Interview Practice & Resources](#-interview-practice--resources)
+  - [Classic Embedded Interview Questions](#classic-embedded-interview-questions)
+  - [LeetCode for Embedded Developers](#leetcode-for-embedded-developers)
+  - [Behavioral Interview Prep](#behavioral-interview-prep)
+  - [Interview Preparation Guides](#interview-preparation-guides)
+- [Company-Specific Preparation](#-company-specific-preparation)
+- [System Design for Interviews](#%EF%B8%8F-system-design-for-interviews)
+  - [System Design Methodology](#system-design-methodology)
+  - [Distributed Systems Concepts](#distributed-systems-concepts)
+  - [Embedded System Design Topics](#embedded-system-design-topics)
+  - [System Design Examples](#system-design-examples)
+- [Additional Resources](#-additional-resources)
+  - [Reference Documents](#reference-documents)
+
+---
+
 ## 🎯 **Interview Preparation Strategy**
 
 ### **🔥 High Priority (95%+ of interviews)**
+
 Start here → [C Programming Mastery](#c-programming-mastery) → [Hardware Fundamentals](#hardware-fundamentals) → [Communication Interfaces](#communication-interfaces--protocols)
 
 ### **⚡ Medium Priority (70%+ of interviews)**
+
 Focus on → [Real-Time Systems](#real-time-systems--rtos) → [Debugging & Testing](#debugging--testing) → [System Integration](#system-integration)
 
 ### **💎 Advanced Topics (50%+ for senior roles)**
+
 Master → [Advanced Hardware](#advanced-hardware) → [Security](#embedded-security) → [Performance Optimization](#performance-optimization)
 
 ## 🔥 **High Priority Topics (95%+ of interviews)**
 
 ### **C Programming Mastery**
+
 *Essential foundation - appears in virtually all embedded interviews*
 
 #### **Core Language Fundamentals**
+
 - **[C Language Fundamentals](./Embedded_C/C_Language_Fundamentals.md)** - Data types, control structures, syntax
 - **[Pointers and Memory Addresses](./Embedded_C/Pointers_Memory_Addresses.md)** - Pointer arithmetic, memory addressing
 - **[Type Qualifiers](./Embedded_C/Type_Qualifiers.md)** - volatile, const, restrict in embedded context
 - **[Bit Manipulation](./Embedded_C/Bit_Manipulation.md)** - Bit operations, masking, register manipulation
 
 #### **Memory Management (Critical for interviews)**
+
 - **[Memory Management](./Embedded_C/Memory_Management.md)** - Stack vs heap, allocation strategies
 - **[Structure Alignment](./Embedded_C/Structure_Alignment.md)** - Memory layout, padding optimization
 - **[Memory Models](./Embedded_C/Memory_Models.md)** - Stack, heap, static memory concepts
@@ -63,6 +107,7 @@ Master → [Advanced Hardware](#advanced-hardware) → [Security](#embedded-secu
 - **[Stack Overflow Prevention](./Embedded_C/Stack_Overflow_Prevention.md)** - Stack analysis and protection
 
 #### **Advanced C Programming**
+
 - **[Inline Functions and Macros](./Embedded_C/Inline_Functions_Macros.md)** - Performance optimization, code size trade-offs
 - **[Compiler Intrinsics](./Embedded_C/Compiler_Intrinsics.md)** - Hardware-specific optimizations, vendor extensions
 - **[Assembly Integration](./Embedded_C/Assembly_Integration.md)** - C-ASM interfacing, critical path optimization
